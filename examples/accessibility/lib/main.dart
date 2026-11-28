@@ -10,6 +10,6 @@ class AccessibleApp extends StatelessWidget {
     return MaterialApp(
       title: 'Your accessible app',
       home: Scaffold(appBar: AppBar(title: const Text('Your accessible app'))),
-    );
+    ); privada 
   }
 }
