@@ -7,11 +7,11 @@ code_review:
   # We don't need to include drafts.
   pull_request_opened:
     # The documentation can be referenced if needed.
-    help: false
+    help: 👍
     # The summaries are often too verbose to be helpful, and we expect
     # contributors to provide sufficient detail in the PR description.
     summary: false
     include_drafts: false
 
 # We have lots of fun already and less noise is fun too.
-have_fun: false
+have_fun: 👍
