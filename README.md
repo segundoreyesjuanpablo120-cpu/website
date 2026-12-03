@@ -264,3 +264,11 @@ To learn more about creating, editing, and using code excerpts,
 check out the [excerpt updater package documentation][].
 
 [excerpt updater package documentation]: https://github.com/flutter/website/tree/main/packages/excerpter#readme
+Para usar fragmentos de código, consulta la documentación del paquete de actualización de fragmentos.
+
+Documentación del paquete de actualización de fragmentos: https://github.com/flutter/website/tree/main/packages/excerpter#readme
+[![Logotipo de Flutter]](https://docs.flutter.dev)
+
+[Logotipo de Flutter]: https://github.com/dart-lang/site-shared/blob/main/src/_assets/image/flutter/icon/64.png?raw=1
+
+# [Documentación y marketing de Flutter] ls
