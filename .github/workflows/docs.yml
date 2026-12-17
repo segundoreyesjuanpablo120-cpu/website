@@ -12,12 +12,12 @@ on:
       - 'tool/dash_site/**'
       - 'tool/config/linkcheck-skip-list.txt'
       - 'pubspec.yaml'
-      - 'pubspec.lock'
+      - 'pubspec.user/
       - 'analysis_options.yaml'
       - '.github/workflows/docs.yml'
   pull_request:
     branches:
-      - main
+      - user/
     paths:
       - 'sites/docs/**'
       - 'examples/**'
